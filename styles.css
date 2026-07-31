@@ -1,0 +1,95 @@
+/* Estilos generales */
+body{
+    font-family: 'Arial', sans-serif; /*Fuente*/
+    line-height: 1.6; /*Espacio entre lineas*/
+    background-color: rgb(236, 190, 238); /*Fondo de la pagina*/
+    color: #333; /*Color del texto*/
+    margin: 0;
+    padding: 0px;
+}
+
+.container{
+    width: 80%; /*Ancho del contenedor*/
+    max-width: width 800px;
+    margin: 20px auto; /*Margen superior e inferior*/
+    background: white; /*Fondo blanco para el contenedor*/
+    padding: 20px; /*Separa el contenido del contenedor*/
+    box-shadow: 0 0 10px rgba (0,0,0,0.1); /*Sombra alrededor del contenedor*/
+}
+/*Encabezados*/
+header{
+    text-align: center; /*Centra todo el texto*/
+    margin-bottom: 20px;
+}
+
+.profile-pic{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #f06cee;
+}
+
+h1 {
+    color: #f982e3;
+    margin: 10px 0;
+}
+
+/*Selecciones*/
+.section{
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px dashed #ddd;
+}
+
+h2 {
+    color: #502c4a;
+    font-size: 1.3 em;
+}
+/*Listas*/
+ul{
+    padding-left: 20px;
+}
+
+.skills{
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills li {
+    background: #cb8bfc;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/*Estilos para el boton de imprimir*/
+.print-button-container {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.print-button{
+    background-color: #fc0488;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+.print-button:hover {
+    background-color: rgb(175, 247, 255);
+}
+
+/*Estilos para impresión*/
+@media print {
+    .print-button-container{
+        display: none;
+    }
+}

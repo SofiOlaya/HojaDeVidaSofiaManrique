@@ -1,0 +1,70 @@
+<!DOCTYPE html> 
+<html lang="es"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Hoja de Vida</title> 
+        <link rel="stylesheet" href="styles.css"> <!--Enlaza el archivo CSS (styles.css) para dar estilos al HTML.-->
+</head>
+<body>  <!--Contiene todo el contenido visible de la página (textos, imágenes, etc.).-->
+    <div class="container">  <!--Un contenedor general para organizar el contenido. La clase container se usa en CSS para dar estilos (como márgenes o anchos).-->
+        <!-- Encabezado con nombre y foto -->
+        <header>  <!--Sección semántica para el encabezado de la página (logo, nombre, título).-->
+            <img src="Imagenes\Hoja de vida.jpe" alt="Mi foto" class="profile-pic">  
+            <h1>Sofia Manrique Ortiz</h1> 
+            <p>Desarrolladora Web Junior</p>  
+        </header>
+
+        <!-- Botón de imprimir -->
+        <div class="print-button-container">
+            <button onclick="window.print()" class="print-button">🖨️ Imprimir / Guardar PDF</button>
+        </div>
+
+        <!-- Secciones principales -->
+        <section class="section"> 
+            <h2>📌 Información Personal</h2>  
+            <ul>  <!--Crea una lista desordenada (con viñetas). Cada <li> es un ítem de la lista.-->
+                <li><strong>Email:</strong>d.soof09@gmail.com</li>
+                <li><strong>Teléfono:</strong> +57 300 123 4567</li>
+                <li><strong>Ubicación:</strong> Chinchina, Caldas, Colombia</li>
+            </ul>
+        </section>
+
+        <section class="section">  
+            <h2>🎓 Educación</h2>
+            <div class="item">  <!--Un contenedor para agrupar elementos relacionados-->
+                <h3>Institución Educativa Santa Teresita</h3>
+                <p>Bachiller técnico en programación web | 2025</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>💼 Experiencia Laboral</h2>
+            <div class="item">
+                
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🛠️ Habilidades</h2>
+            <ul class="skills">  <!--Lista desordenada con la clase skills para estilos personalizados (ej: mostrar habilidades)-->
+                <li>HTML/CSS</li>
+                <li>Figma</li>
+                <li>JavaScript Básico</li>
+            </ul>
+        </section>
+    </div>  <!--Cierra el contenedor principal -->
+    <section>
+        <h2>Declaración</h2>
+        <p>Hago constar que la informacion aqui consignada es veridica y puede ser comprobada por cualquier persona</p>
+
+    </section>
+    <!--footer / Pie de pagina-->
+    <footer class="footer">
+        <div class="container">
+            <p>©Copyright Julio 29-2026 SofiaManriqueWebIngenieria -All Rights Reserved </p>
+        </div>
+    </footer>
+
+</body>
+</html>
